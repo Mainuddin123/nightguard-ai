@@ -1,0 +1,22 @@
+{
+    "name":  "omega-nightshift",
+    "version":  "0.1.0",
+    "private":  true,
+    "type":  "module",
+    "scripts":  {
+                    "typecheck":  "tsc --noEmit",
+                    "start":  "tsx src/index.ts",
+                    "tick":  "tsx src/index.ts --tick",
+                    "loop":  "tsx src/index.ts --loop"
+                },
+    "dependencies":  {
+                         "@future-agi/omega-core":  "latest",
+                         "@future-agi/omega-memory":  "latest",
+                         "@future-agi/omega-sdk":  "latest"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "^22.0.0",
+                            "tsx":  "^4.0.0",
+                            "typescript":  "^5.0.0"
+                        }
+}
