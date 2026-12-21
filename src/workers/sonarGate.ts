@@ -9,7 +9,10 @@ export async function checkSonarQualityGate(): Promise<SonarGateResult> {
     return { status: "SKIPPED", detail: "SONAR_PROJECT_KEY not set" };
   }
 
-  const host = (process.env.SONAR_HOST_URL ?? "https://sonarcloud.io").replace(/\/+$/, "");
+  let host = (process.env.SONAR_HOST_URL ?? "https://sonarcloud.io").trim();
+while (host.endsWith("/")) {
+  host = host.slice(0, -1);
+}
   const token = process.env.SONAR_TOKEN?.trim() ?? "";
   const url = `${host}/api/qualitygates/project_status?projectKey=${encodeURIComponent(projectKey)}`;
 
