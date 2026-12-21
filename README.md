@@ -1,4 +1,4 @@
-[![Quality gate status](https://sonarcloud.io)](https://sonarcloud.io)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Mainuddin123_nightguard-ai&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Mainuddin123_nightguard-ai)
 
 # NightGuard AI
 
