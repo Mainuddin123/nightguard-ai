@@ -1,3 +1,5 @@
+[![Quality gate status](https://sonarcloud.io)](https://sonarcloud.io)
+
 # NightGuard AI
 
 **Autonomous security triage and quality-gate platform.**
@@ -168,3 +170,4 @@ OMEGA_STAGE_CMD="npm --prefix <path-to>/omega-nightshift run tick"
 ## License
 
 Specify your license here (for example, MIT) and add a matching `LICENSE` file to the repository.
+
