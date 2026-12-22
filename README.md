@@ -74,7 +74,7 @@ Select-String -Path $latest.FullName -Pattern "ERROR|FAIL|Exception"
 ```
 ## Demo Video
 - **GitHub Repository MP4:** [Watch the 3-minute NightGuard AI Demo](./assets/demo.mp4)
-- **Google Drive Backup:** [Watch on Google Drive](<"G:\My Drive\nightshift ai demo.mp4">)
+- **Google Drive Backup:** [Watch on Google Drive](https://drive.google.com/file/d/1r-jlQvjbmlg4CdeuVVl1QnuWKiancVSf/view?usp=drivesdk)
 
 ---
 
