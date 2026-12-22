@@ -73,16 +73,9 @@ Select-String -Path $latest.FullName -Pattern "tick |DONE - cycle" | Measure-Obj
 Select-String -Path $latest.FullName -Pattern "ERROR|FAIL|Exception"
 ```
 
----
-
-## Demo Walkthrough (≤ 3 Minutes)
-
-1. **Repo & Quality Gate (`0:00–0:45`):** GitHub repository overview and live green SonarQube Cloud **`OK`** badge.
-2. **Soak Audit & Recovery (`0:45–2:00`):** `nightshift-20261221-070452.log` showing 19/24 cycles, 0 errors, and `SKIP - resumed from saved checkpoint` recovery lines.
-3. **Morning Digest & UI (`2:00–3:00`):** Summary output (`morning_digest`) and Demo vs. Live mode overview.
-
-*Demo Link:* Add your recorded video link here before submission.
-
+*Demo Link:* .
+## Demo Video
+[Watch the 3-minute NightGuard AI Demo (MP4)](./assets/demo.mp4)
 ---
 
 ## License
