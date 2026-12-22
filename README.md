@@ -72,10 +72,9 @@ $latest.Name
 Select-String -Path $latest.FullName -Pattern "tick |DONE - cycle" | Measure-Object
 Select-String -Path $latest.FullName -Pattern "ERROR|FAIL|Exception"
 ```
-
 ## Demo Video
 - **GitHub Repository MP4:** [Watch the 3-minute NightGuard AI Demo](./assets/demo.mp4)
-- **Google Drive Backup:** Add your shareable link for `G:\My Drive\nightshift ai demo.mp4` (set sharing to **Anyone with the link can view** first)
+- **Google Drive Backup:** [Watch on Google Drive](<"G:\My Drive\nightshift ai demo.mp4">)
 
 ---
 
